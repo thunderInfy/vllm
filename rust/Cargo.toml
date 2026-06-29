@@ -6,7 +6,6 @@ members = [
     "src/llm",
     "src/managed-engine",
     "src/metrics",
-    "src/mock-engine",
     "src/parser",
     "src/parser/python",
     "src/server",
